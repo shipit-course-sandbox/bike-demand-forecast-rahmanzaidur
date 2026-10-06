@@ -1,0 +1,3 @@
+# Exact versions keep CI results reproducible.
+numpy==2.5.5
+pytest==9.2.0
