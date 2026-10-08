@@ -1,0 +1,19 @@
+# All model settings live here. Change values here, not in the code.
+
+data:
+  path: data/bike_hours.csv
+  target: rentals     # what the model forecasts: bikes rented in an hour
+  test_share: 0.25    # the last 25% of the hours are held out for evaluation
+
+# The feature groups the model learns from (each one is a function in src/features.py).
+features:
+  - hour_x_daytype
+  - month
+
+model:
+  alpha: 1.0      # regularization strength: larger = simpler model
+  max_iter: 1000  # solver steps allowed; training fails if it needs more
+
+report:
+  title: Bike Demand Forecast model report
+  decimals: 3
