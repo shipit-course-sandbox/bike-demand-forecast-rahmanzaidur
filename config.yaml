@@ -9,6 +9,7 @@ data:
 features:
   - hour_x_daytype
   - month
+  - weather
 
 model:
   alpha: 1.0      # regularization strength: larger = simpler model
