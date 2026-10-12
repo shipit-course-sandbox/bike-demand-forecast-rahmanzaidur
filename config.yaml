@@ -9,6 +9,7 @@ data:
 features:
   - hour_x_daytype
   - month
+  - year
   - weather
 
 model:
