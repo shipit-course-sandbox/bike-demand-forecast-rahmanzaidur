@@ -10,6 +10,7 @@ features:
   - hour_x_daytype
   - month
   - year
+  - holiday
   - weather
 
 model:
